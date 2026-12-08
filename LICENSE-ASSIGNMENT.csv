@@ -1,0 +1,15 @@
+file,content_type,license,spdx,redistribution_rights
+CITATION.cff,citation-metadata,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+evidence/claims-register.csv,original-research-data,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+evidence/qualification-status.json,original-research-data,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+evidence/results.csv,original-research-data,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+LICENSE,license-text,n/a,n/a,n/a
+LICENSE-docs.md,license-text,n/a,n/a,n/a
+LIMITATIONS.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+METHODOLOGY.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+NOTICE,license-text,n/a,n/a,n/a
+README.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+REFERENCES.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+REPRODUCIBILITY.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+SECURITY.md,original-documentation,CC-BY-4.0,CC-BY-4.0,owner-attestation-required
+THIRD-PARTY-NOTICES.md,license-text,n/a,n/a,n/a

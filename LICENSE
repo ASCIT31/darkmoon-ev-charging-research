@@ -1,0 +1,14 @@
+Darkmoon EV-Charging Research — licensing
+
+Two-part scheme (see LICENSE-docs.md for the prose license):
+
+1. CODE (scripts, if any): Apache License 2.0.
+   You may obtain a copy at https://www.apache.org/licenses/LICENSE-2.0
+   Apache-2.0 is chosen for its explicit patent grant, appropriate for security research code.
+
+2. DOCUMENTATION & RESEARCH TEXT (README and all .md, plus evidence/ data):
+   Creative Commons Attribution 4.0 International (CC-BY-4.0) — see LICENSE-docs.md.
+
+SPDX: Apache-2.0 (code) AND CC-BY-4.0 (docs/data).
+
+Final license to be confirmed by the repository owner before public release.

@@ -1,0 +1,7 @@
+claim_id,claim,support,evidence,status
+C1,"ev-charging is PARTIAL with no standalone findings","local evidence shows no ev-charging export",qualification-status.json,PASS
+C2,"related EV specialists produced lab findings (7/8/3/11)","local per-specialist JSON exports",results.csv,PASS (system-reported, not independently verified)
+C3,"CVE-2026-27772 CISA 9.4 / NVD 9.8, ev.energy","NVD API + ChatGPT CVE-record check",NVD-CVE-2026-27772.json,PASS
+C4,"CVE-2024-25998 7.3 limited-privilege, Phoenix Contact CHARX","NVD API + CERT VDE VDE-2024-011",NVD-CVE-2024-25998.json,PASS
+C5,"EV-charging is an established research discipline","Energies/IJIS/Sandia/OCPPStorm + NIST IR 8473 + Argonne",REFERENCES.md,PASS (institutional sources verified separately)
+C6,"finding count 43 (earlier draft)","no supporting export found","(removed)",REMOVED — unverifiable

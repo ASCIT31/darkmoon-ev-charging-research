@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Darkmoon EV-Charging Research"
+message: "If you reference this research, please cite it as below."
+type: dataset
+authors:
+  - name: "Darkmoon (ASCIT31)"
+abstract: "Applied, laboratory-scoped research on the EV-charging protocol surface (OCPP/OCPI/ISO 15118), with system-reported results and public references. Qualification status: PARTIAL."
+license: CC-BY-4.0
+date-released: "2026-12-07"

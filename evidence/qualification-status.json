@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-08",
+  "specialist": "ev-charging",
+  "qualification_dimensions": {
+    "campaign_state": "completed",
+    "environment": "lab",
+    "functional_qualification": "not-established-individually",
+    "evidence_level": "system-reported"
+  },
+  "system_reported_findings": "43",
+  "note": "CO-DISPATCH ev-charging+ocpp-csms; campaign-level, not attributable to either specialist alone",
+  "disclaimer": "Four dimensions are independent: a completed campaign on a mock, or an aborted campaign with valid partial observations, is NOT a full qualification. System-reported, not independently verified; counts are per-campaign, not aggregated, not transferred between agents. Full registry: E2E-CAMPAIGNS-PUBLIC.csv (public, redacted)"
+}

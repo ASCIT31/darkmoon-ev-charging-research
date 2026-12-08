@@ -1,0 +1,9 @@
+Darkmoon ev-charging research
+Copyright (c) 2026 ASC-IT / Darkmoon.
+
+This repository contains ORIGINAL research documentation only.
+- Prose and documentation: CC-BY-4.0 (see LICENSE-docs.md).
+- No third-party source code is redistributed here.
+- Standards, regulations and CVE identifiers are cited as factual references only; no normative text is reproduced in full.
+- Raw exploit detail, finding JSON, provenance archives, IP addresses, endpoints, credentials and MCP logs are HELD INTERNALLY and are NOT published in this repository.
+- No organisation is stated or implied to use, endorse, or be assessed by Darkmoon. Only designated laboratory targets were assessed; results are system-reported for human review, not independently certified.

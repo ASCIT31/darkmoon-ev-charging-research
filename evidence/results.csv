@@ -1,0 +1,6 @@
+specialist,qualification_status,lab_findings,evidence_file,note
+ev-charging,PARTIAL,n/a,,"orchestration/dispatch role; no standalone export; not attributed others' results"
+ocpp-csms,lab-qualified,7,(held internally),
+ocpi-roaming,lab-qualified,8,(held internally),"cross-party exposure + unbound token (leaky lab)"
+evse-device,lab-qualified,3,(held internally),
+iso15118-pnc,PARTIAL,11,(held internally),"no complete SECC; PnC interop not demonstrated"
